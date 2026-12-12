@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "connect-the-dots"
+version = "1.0.0"
+description = "Neurosymbolic cross-domain literature-based discovery: find connections that keyword search misses."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+authors = [{name = "Himanshu Tripathi"}]
+dependencies = []
+
+[project.scripts]
+dots = "dots_cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["dots_cli"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

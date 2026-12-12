@@ -1,0 +1,29 @@
+{
+  "name": "connect-the-dots",
+  "version": "1.0.0",
+  "description": "Find connections that keyword search misses. Neurosymbolic cross-domain literature-based discovery with degree-normalized hub penalties and auditable Research Passports.",
+  "author": {
+    "name": "Himanshu Tripathi",
+    "url": "https://github.com/himanshu5trpth"
+  },
+  "homepage": "https://github.com/himanshu5trpth/connect-the-dots",
+  "repository": "https://github.com/himanshu5trpth/connect-the-dots",
+  "license": "MIT",
+  "keywords": [
+    "neurosymbolic-ai",
+    "literature-based-discovery",
+    "hypergraph",
+    "knowledge-graph",
+    "mcp"
+  ],
+  "skills": [
+    "skills/dots",
+    "skills/connect-the-dots"
+  ],
+  "mcpServers": {
+    "connect-the-dots": {
+      "command": "python",
+      "args": ["-m", "connect_the_dots.cli", "mcp"]
+    }
+  }
+}

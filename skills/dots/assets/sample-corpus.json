@@ -1,0 +1,32 @@
+{
+  "papers": [
+    {
+      "paper_id": "sample-eco-1",
+      "title": "Early Warning Signals in Coral Reef Phase Shifts",
+      "domain": "Ecological Resilience",
+      "year": 2021,
+      "authors": ["A. Scheffer", "B. Carpenter"],
+      "abstract": "Rising lag-1 autocorrelation and critical slowing down precede coral-algal regime shifts. Optimization of survey cadence improves accuracy.",
+      "concepts": ["coral regime shift", "critical slowing down", "lag-1 autocorrelation", "optimization", "accuracy"],
+      "methods": ["AR(1) rolling window estimator"],
+      "datasets": ["Great Barrier Reef transect series"],
+      "findings": ["Lag-1 autocorrelation increases prior to reef collapse."],
+      "conditions": ["slowly driven nonlinear dynamical system"],
+      "outcomes": ["early warning before regime shift"]
+    },
+    {
+      "paper_id": "sample-cons-1",
+      "title": "Metastable View-Change Stalls in WAN Consensus",
+      "domain": "Distributed Consensus",
+      "year": 2024,
+      "authors": ["D. Malkhi", "I. Abraham"],
+      "abstract": "Commit-latency lag-1 autocorrelation exhibits critical slowing down before view-change livelock. Optimization of backoff improves accuracy.",
+      "concepts": ["consensus livelock", "critical slowing down", "lag-1 autocorrelation", "optimization", "accuracy"],
+      "methods": ["AR(1) rolling window estimator"],
+      "datasets": ["BFT-Bench WAN trace"],
+      "findings": ["Commit-latency AR(1) spikes prior to consensus livelock."],
+      "conditions": ["slowly driven nonlinear dynamical system"],
+      "outcomes": ["early warning before consensus stall"]
+    }
+  ]
+}

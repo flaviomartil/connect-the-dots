@@ -1,0 +1,11 @@
+{
+  "name": "connect-the-dots",
+  "version": "1.0.0",
+  "description": "Find connections that keyword search misses. Neurosymbolic cross-domain bridge discovery with Adamic-Adar/IDF hub penalties and Ego-Hypergraph Dossiers.",
+  "author": {
+    "name": "Himanshu Tripathi",
+    "url": "https://github.com/himanshu5trpth"
+  },
+  "license": "MIT",
+  "skills": "./skills/"
+}

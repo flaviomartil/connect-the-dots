@@ -1,0 +1,14 @@
+{
+  "name": "connect-the-dots-marketplace",
+  "owner": {
+    "name": "Himanshu Tripathi"
+  },
+  "plugins": [
+    {
+      "name": "connect-the-dots",
+      "source": "./",
+      "description": "Find connections that keyword search misses. Neurosymbolic cross-domain bridge discovery.",
+      "version": "1.0.0"
+    }
+  ]
+}
